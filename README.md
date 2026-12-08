@@ -6,14 +6,10 @@
 
 ## 最新参赛版
 
-参赛材料 V1.1，游戏版本 V1.0，Windows 10/11 64 位离线试玩。请下载下方 Release 中的 `留我不留_V1.1_完整参赛包.zip`，解压后按包内《运行与玩法说明》启动。无需网络连接。
+参赛材料 V1.1，游戏版本 V1.0，支持 Windows 10/11 64 位离线试玩。下载完整参赛包，解压后按包内《运行与玩法说明》启动。无需网络连接。
 
-[下载最新完整参赛包](https://github.com/big-brown-bear/liuwobuliu-showcase/releases/tag/v1.1)
+[下载 Windows 离线参赛包](https://github.com/big-brown-bear/liuwobuliu-showcase/releases/download/v1.1/Liuwobuliu-V1.1-Windows-offline.zip)
 
-[观看 1 分 41 秒实机演示](https://github.com/big-brown-bear/liuwobuliu-showcase/releases/download/v1.1/留我不留_参赛演示_带字幕.mp4)
-
-## 作品说明
-
-[作品说明与教学设计 PDF](https://github.com/big-brown-bear/liuwobuliu-showcase/releases/download/v1.1/留我不留_作品说明与教学设计.pdf)
+[作品说明与教学设计 PDF](https://github.com/big-brown-bear/liuwobuliu-showcase/releases/download/v1.1/Liuwobuliu-project-and-learning-design.pdf)
 
 团队完成玩法策划、三维角色与场景制作、网页交互、原创音乐音效、测试与离线打包。制作中使用 Hi3D Agent 辅助策划、美术参考与三维建模，使用 Codex 辅助网页实现与测试。
